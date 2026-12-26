@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="Hexa : un hexagone et une coche">
+  <rect x="1" y="1" width="98" height="98" rx="22" fill="#161A2B" stroke="#2E3553" stroke-width="1.5"/>
+  <path d="M50 15 80 32.5v35L50 85 20 67.5v-35Z" fill="#222A4A" stroke="#A9B4FF" stroke-width="6" stroke-linejoin="round"/>
+  <path d="m36 51 10 11 19-23" fill="none" stroke="#7FE3B0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

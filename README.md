@@ -1,6 +1,16 @@
+<p align="center"><img src="assets/icon.svg" width="88" alt="Icône : un hexagone et une coche"></p>
+
 # Hexa-AI Benchmark
 
-Framework d'évaluation industrielle de la capacité des agents IA à livrer des solutions logicielles **opérationnelles**, **architecturalement robustes** et **professionnelles**.
+Que vaut vraiment le logiciel livré par un agent IA ? Hexa-AI lui confie un projet complet, le construit, le lance, l'attaque, puis le note.
+
+Une démonstration réussie ne prouve pas grand-chose. Ici, un auditeur automatique vérifie que le livrable se construit, démarre et tient ses promesses, que son architecture est saine, et combien la session a coûté.
+
+- **Deux défis** : une API de gestion de tâches (TypeScript, GraphQL, deux bases de données) et une créature 3D animée dans Blender.
+- **Cinq critères** pour l'API : fonctionnement, architecture, qualité du code, traçabilité et coût.
+- **Des essais réels** : scénarios de bout en bout, jetons falsifiés, isolation entre utilisateurs, temps de réponse.
+- **Une triche détectée** : tests sans assertion, fichiers vides ou règles contournées coûtent des points.
+- **Des résultats comparables** : chaque passage publié indique son modèle, son effort et son barème.
 
 ---
 
